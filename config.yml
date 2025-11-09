@@ -1,0 +1,2 @@
+llm_root: "http://localhost:1234/"
+generate_endpoint: "api/v0/chat/completions"

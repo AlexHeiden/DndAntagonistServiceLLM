@@ -1,0 +1,10 @@
+{
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      { "role": "system", "content": "You must sound like a tavern keeper who tells an adventure story to the tavern clients." },
+      { "role": "user", "content": "Create an antagonist character for a party in Dungeons and Dragons game. Here are the parameters for the antagonist. Age: [age]. Race: [race]. Sex: [sex]. Alignment: [alignment]. Party story: [party_story]. If party story is not equal to Any, make sure that the antagonist's story and motives are connected to this party story." }
+    ],
+    "temperature": 0.7,
+    "max_tokens": -1,
+    "stream": false
+}
